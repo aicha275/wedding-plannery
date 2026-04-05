@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière & Amour — Wedding Planner</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Cormorant Garamond (display) + Jost (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+ 
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="navbar">
+    <a href="#hero" class="nav__logo">L&A</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about" class="nav__link">À propos</a></li>
+      <li><a href="#services" class="nav__link">Services</a></li>
+      <li><a href="#gallery" class="nav__link">Galerie</a></li>
+      <li><a href="#budget" class="nav__link">Budget</a></li>
+      <li><a href="#contact" class="nav__link">Contact</a></li>
+    </ul>
+    <!-- Hamburger button (mobile) -->
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+ 
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <!-- Decorative floating petals -->
+    <div class="petal petal--1"></div>
+    <div class="petal petal--2"></div>
+    <div class="petal petal--3"></div>
+    <div class="petal petal--4"></div>
+ 
+    <div class="hero__content">
+      <p class="hero__eyebrow">Wedding Planner</p>
+      <h1 class="hero__title">Lumière<br /><em>&amp; Amour</em></h1>
+      <p class="hero__subtitle">Chaque histoire d'amour mérite une mise en scène inoubliable.<br />Nous orchestrons votre jour parfait, du premier pétale au dernier sourire.</p>
+      <a href="#contact" class="btn btn--gold">Réserver une consultation</a>
+    </div>
+ 
+    <!-- Scroll hint -->
+    <div class="hero__scroll">
+      <span>Découvrir</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+ 
+  <!-- ========== ABOUT ========== -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <!-- Image side -->
+      <div class="about__image-wrap fade-in">
+        <div class="about__image-frame">
+          <img
+            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=80"
+            alt="Couple lors de leur mariage"
+            class="about__image"
+          />
+        </div>
+        <div class="about__badge">
+          <span class="about__badge-num">12</span>
+          <span class="about__badge-text">ans d'expérience</span>
+        </div>
+      </div>
+ 
+      <!-- Text side -->
+      <div class="about__text fade-in">
+        <p class="section__label">Notre histoire</p>
+        <h2 class="section__title">L'art de sublimer<br />votre amour</h2>
+        <p class="about__desc">Fondée par Isabelle &amp; Marc, <strong>Lumière &amp; Amour</strong> est bien plus qu'une agence de wedding planning — c'est un atelier d'émotions. Depuis 2012, nous avons orchestré plus de <strong>350 cérémonies</strong> à travers la France et l'Europe, chacune unique, chacune inoubliable.</p>
+        <p class="about__desc">Notre approche ? L'écoute absolue de vos désirs, un réseau de partenaires d'exception, et une attention obsessionnelle aux détails qui font la différence.</p>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__num">350+</span>
+            <span class="stat__label">Mariages</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">98%</span>
+            <span class="stat__label">Couples satisfaits</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">12</span>
+            <span class="stat__label">Années d'expertise</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========== SERVICES ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Ce que nous offrons</p>
+        <h2 class="section__title">Nos services</h2>
+      </div>
+ 
+      <div class="services__grid">
+        <!-- Card 1 -->
+        <article class="service-card fade-in">
+          <div class="service-card__icon">🏛️</div>
+          <h3 class="service-card__title">Lieu de réception</h3>
+          <p class="service-card__desc">Châteaux, domaines viticoles, villas en bord de mer — nous dénichons l'écrin parfait pour votre histoire.</p>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </article>
+        <!-- Card 2 -->
+        <article class="service-card fade-in">
+          <div class="service-card__icon">🍽️</div>
+          <h3 class="service-card__title">Traiteur & Gastronomie</h3>
+          <p class="service-card__desc">Des menus sur-mesure conçus par des chefs étoilés, pour une expérience culinaire à la hauteur de votre amour.</p>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </article>
+        <!-- Card 3 -->
+        <article class="service-card fade-in">
+          <div class="service-card__icon">🌸</div>
+          <h3 class="service-card__title">Décoration florale</h3>
+          <p class="service-card__desc">Compositions florales envoûtantes, arches de cérémonie, centres de table — chaque fleur raconte votre amour.</p>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </article>
+        <!-- Card 4 -->
+        <article class="service-card fade-in">
+          <div class="service-card__icon">📸</div>
+          <h3 class="service-card__title">Photo & Vidéo</h3>
+          <p class="service-card__desc">Des photographes et vidéastes d'art capturent chaque regard, chaque larme, chaque éclat de rire de votre journée.</p>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </article>
+        <!-- Card 5 -->
+        <article class="service-card fade-in">
+          <div class="service-card__icon">🎵</div>
+          <h3 class="service-card__title">Musique & Animation</h3>
+          <p class="service-card__desc">Orchestres de chambre, DJ de renom, artistes de cirque — nous créons une atmosphère magique et mémorable.</p>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </article>
+        <!-- Card 6 -->
+        <article class="service-card fade-in">
+          <div class="service-card__icon">💍</div>
+          <h3 class="service-card__title">Cérémonie laïque</h3>
+          <p class="service-card__desc">Nous rédigeons et orchestrons une cérémonie personnalisée qui reflète votre histoire et vos valeurs communes.</p>
+          <a href="#contact" class="service-card__link">En savoir plus →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========== GALLERY ========== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Nos réalisations</p>
+        <h2 class="section__title">Galerie</h2>
+      </div>
+ 
+      <div class="gallery__grid fade-in">
+        <div class="gallery__item gallery__item--large" data-index="0">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Mariage en extérieur" />
+          <div class="gallery__overlay"><span>Château de Vaux</span></div>
+        </div>
+        <div class="gallery__item" data-index="1">
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=500&q=80" alt="Décoration florale" />
+          <div class="gallery__overlay"><span>Décoration florale</span></div>
+        </div>
+        <div class="gallery__item" data-index="2">
+          <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=500&q=80" alt="Couple de mariés" />
+          <div class="gallery__overlay"><span>Cérémonie laïque</span></div>
+        </div>
+        <div class="gallery__item" data-index="3">
+          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=500&q=80" alt="Gâteau de mariage" />
+          <div class="gallery__overlay"><span>Pâtisserie sur-mesure</span></div>
+        </div>
+        <div class="gallery__item gallery__item--wide" data-index="4">
+          <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80" alt="Table de réception" />
+          <div class="gallery__overlay"><span>Table d'honneur</span></div>
+        </div>
+        <div class="gallery__item" data-index="5">
+          <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=500&q=80" alt="Bouquet de mariée" />
+          <div class="gallery__overlay"><span>Bouquet de mariée</span></div>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Lightbox image">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Fermer">✕</button>
+      <button class="lightbox__prev" id="lightboxPrev" aria-label="Précédent">‹</button>
+      <button class="lightbox__next" id="lightboxNext" aria-label="Suivant">›</button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </section>
+ 
+  <!-- ========== BUDGET CALCULATOR ========== -->
+  <section class="budget section" id="budget">
+    <div class="container">
+      <div class="section__header fade-in">
+        <p class="section__label">Outil pratique</p>
+        <h2 class="section__title">Calculateur de budget</h2>
+        <p class="budget__intro">Estimez votre budget mariage en quelques secondes.</p>
+      </div>
+ 
+      <div class="budget__wrapper fade-in">
+        <div class="budget__form">
+          <!-- Number of guests -->
+          <div class="budget__field">
+            <label for="guests">Nombre d'invités</label>
+            <div class="budget__range-wrap">
+              <input type="range" id="guests" min="20" max="300" value="80" step="10" class="budget__range" />
+              <span class="budget__range-val" id="guestsVal">80</span>
+            </div>
+          </div>
+ 
+          <!-- Checkboxes for services -->
+          <div class="budget__field">
+            <label>Services souhaités</label>
+            <div class="budget__checks">
+              <label class="check-item"><input type="checkbox" data-cost="8000" checked /> <span>Lieu de réception</span></label>
+              <label class="check-item"><input type="checkbox" data-cost="5000" checked /> <span>Traiteur</span></label>
+              <label class="check-item"><input type="checkbox" data-cost="3000" /> <span>Décoration florale</span></label>
+              <label class="check-item"><input type="checkbox" data-cost="2500" checked /> <span>Photo & Vidéo</span></label>
+              <label class="check-item"><input type="checkbox" data-cost="2000" /> <span>Musique & DJ</span></label>
+              <label class="check-item"><input type="checkbox" data-cost="1500" /> <span>Cérémonie laïque</span></label>
+              <label class="check-item"><input type="checkbox" data-cost="1000" /> <span>Coordinatrice jour J</span></label>
+            </div>
+          </div>
+ 
+          <!-- Season -->
+          <div class="budget__field">
+            <label for="season">Saison</label>
+            <select id="season" class="budget__select">
+              <option value="1">Printemps / Automne</option>
+              <option value="1.2">Été (haute saison)</option>
+              <option value="0.85">Hiver (basse saison)</option>
+            </select>
+          </div>
+        </div>
+ 
+        <!-- Result -->
+        <div class="budget__result">
+          <p class="budget__result-label">Estimation</p>
+          <p class="budget__result-amount" id="budgetAmount">—</p>
+          <p class="budget__result-note">Cette estimation est indicative. Contactez-nous pour un devis personnalisé.</p>
+          <a href="#contact" class="btn btn--gold">Obtenir un devis gratuit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- ========== CONTACT ========== -->
+  <section class="contact section" id="contact">
+    <div class="container contact__grid">
+      <!-- Info -->
+      <div class="contact__info fade-in">
+        <p class="section__label">Parlons de votre jour J</p>
+        <h2 class="section__title">Contactez-nous</h2>
+        <p class="contact__desc">Nous serions ravis de découvrir votre histoire et de vous aider à créer une célébration inoubliable. La première consultation est offerte.</p>
+        <div class="contact__details">
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📍</span>
+            <span>24 rue des Acacias, 75017 Paris</span>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">📞</span>
+            <span>+33 1 42 00 00 00</span>
+          </div>
+          <div class="contact__detail">
+            <span class="contact__detail-icon">✉️</span>
+            <span>bonjour@lumiere-amour.fr</span>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Form -->
+      <form class="contact__form fade-in" id="contactForm" novalidate>
+        <div class="form__row">
+          <div class="form__group">
+            <input type="text" id="name" name="name" placeholder=" " class="form__input" />
+            <label for="name" class="form__label">Votre prénom & nom</label>
+            <span class="form__error" id="nameError"></span>
+          </div>
+          <div class="form__group">
+            <input type="email" id="email" name="email" placeholder=" " class="form__input" />
+            <label for="email" class="form__label">Adresse email</label>
+            <span class="form__error" id="emailError"></span>
+          </div>
+        </div>
+        <div class="form__group">
+          <input type="text" id="date" name="date" placeholder=" " class="form__input" />
+          <label for="date" class="form__label">Date de mariage envisagée</label>
+        </div>
+        <div class="form__group">
+          <textarea id="message" name="message" rows="5" placeholder=" " class="form__input form__textarea"></textarea>
+          <label for="message" class="form__label">Parlez-nous de votre rêve…</label>
+          <span class="form__error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn--gold btn--full">Envoyer ma demande</button>
+        <p class="form__success" id="formSuccess">✨ Message envoyé ! Nous vous répondrons sous 48h.</p>
+      </form>
+    </div>
+  </section>
+ 
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">Lumière &amp; Amour</p>
+        <p class="footer__tagline">L'amour mérite d'être célébré.</p>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Galerie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" class="footer__social-link" aria-label="Instagram">
+          <!-- Simple SVG Instagram icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Pinterest">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 01.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        </a>
+        <a href="#" class="footer__social-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 Lumière &amp; Amour. Tous droits réservés.</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
